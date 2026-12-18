@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
+<!-- saved from url=(0036)file:///E:/Drive/AmanQUIZ/index.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>AmanQUIZ</title>
 <style>
-  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  * {margin: 0;padding: 0;box-sizing: border-box;-webkit-tap-highlight-color: transparent;}
 
   :root {
     --rosa: #FF6FB5;
@@ -88,6 +88,7 @@
     font-family: inherit;
     flex: 1;
     max-height: 160px;
+    flex-direction: column;
   }
   .option-btn:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--rosa-escuro); }
 
@@ -226,7 +227,7 @@
   }
   .vf-btn {
     flex: 1;
-    font-size: 72px;
+    font-size: 120px;
     font-weight: 900;
     border: none;
     border-radius: 24px;
@@ -260,14 +261,14 @@
     color: var(--preto);
   }
   .result-text {
-    font-size: clamp(64px, 18vw, 180px);
+    font-size: clamp(200px, 18vw, 180px);
     font-weight: 900;
     word-break: break-word;
     line-height: 1.05;
     letter-spacing: 2px;
   }
   .result-box.colored .result-text {
-    text-shadow: 0 4px 0 rgba(0,0,0,0.15);
+    text-shadow: 0 0px 0 rgba(0,0,0,0.15);
   }
   .result-box.plain .result-text {
     color: var(--preto);
@@ -280,7 +281,7 @@
     padding: 8px 18px;
     border-radius: 12px;
     background: rgba(0, 0, 0, 0.18);
-    color: var(--verde-escuro);
+    color: #ffffff;
     backdrop-filter: blur(2px);
   }
   .result-box.colored .result-timestamp {
@@ -309,14 +310,14 @@
       </button>
       <button class="option-btn" data-type="verdade">
         <div class="emoji">🤔</div>
-        <div class="label">Verdade</div>
+        <div class="label">Verdade ou Falso</div>
       </button>
     </div>
   </div>
 
   <!-- TELA 2: ESCRITA -->
   <div class="screen" id="screen-escrita">
-    <button class="btn-main btn-back" data-back>← VOLTAR</button>
+    <button class="btn-main btn-back" data-back="">← VOLTAR</button>
     <div class="screen-header">Digite uma resposta</div>
     <div class="input-area">
       <input type="text" class="text-input" id="input-escrita" placeholder="Digite algo..." autocomplete="off">
@@ -326,7 +327,7 @@
 
   <!-- TELA 3: ESCOLHA -->
   <div class="screen" id="screen-escolha">
-    <button class="btn-main btn-back" data-back>← VOLTAR</button>
+    <button class="btn-main btn-back" data-back="">← VOLTAR</button>
     <div class="screen-header">Escolha uma resposta</div>
     <div class="choice-grid">
       <button class="choice-btn" data-choice="A">A</button>
@@ -338,7 +339,7 @@
 
   <!-- TELA 4: VERDADE -->
   <div class="screen" id="screen-verdade">
-    <button class="btn-main btn-back" data-back>← VOLTAR</button>
+    <button class="btn-main btn-back" data-back="">← VOLTAR</button>
     <div class="screen-header">Escolha uma resposta</div>
     <div class="vf-area">
       <div class="vf-row">
@@ -472,5 +473,5 @@
     }
   });
 </script>
-</body>
-</html>
+
+</body></html>
